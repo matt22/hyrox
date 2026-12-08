@@ -1,11 +1,11 @@
 {
-  "checked_at": "2026-12-08T18:07:51+00:00",
+  "checked_at": "2026-12-08T19:08:02+00:00",
   "event": "HYROX Las Vegas 2027",
   "source_url": "https://usa.hyrox.com/events/hyrox-las-vegas-season-26-27-9bk1ve",
   "tickets": {
     "Men's Open Singles": {
-      "evidence": "Men's Open Singles Add 1 HYROX MEN | Saturday to the cart",
-      "status": "available"
+      "evidence": "Men's Open Singles UNAVAILABLE",
+      "status": "unavailable"
     },
     "Mixed Open Doubles": {
       "evidence": "Mixed Open Doubles UNAVAILABLE",
