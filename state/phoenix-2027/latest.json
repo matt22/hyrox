@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-08T17:07:26+00:00",
+  "checked_at": "2026-12-08T18:08:28+00:00",
   "event": "InBody HYROX Phoenix 2027",
   "source_url": "https://usa.hyrox.com/events/hyrox-phoenix-season-26-27-f5qrtn",
   "tickets": {
@@ -20,8 +20,8 @@
       "status": "available"
     },
     "Women's Open Singles": {
-      "evidence": "Women's Open Singles Add 1 HYROX WOMEN | Sunday to the cart",
-      "status": "available"
+      "evidence": "Women's Open Singles UNAVAILABLE",
+      "status": "unavailable"
     }
   }
 }
