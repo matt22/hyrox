@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-22T20:07:11+00:00",
+  "checked_at": "2026-12-23T08:07:13+00:00",
   "event": "HYROX Las Vegas 2027",
   "source_url": "https://usa.hyrox.com/events/hyrox-las-vegas-season-26-27-9bk1ve",
   "tickets": {
@@ -20,8 +20,8 @@
       "status": "available"
     },
     "Women's Open Singles": {
-      "evidence": "Women's Open Singles Add 1 HYROX WOMEN | Sunday to the cart",
-      "status": "available"
+      "evidence": "Women's Open Singles UNAVAILABLE",
+      "status": "unavailable"
     }
   }
 }
