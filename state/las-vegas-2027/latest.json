@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24T20:07:36+00:00",
+  "checked_at": "2026-12-25T08:07:09+00:00",
   "event": "HYROX Las Vegas 2027",
   "source_url": "https://usa.hyrox.com/events/hyrox-las-vegas-season-26-27-9bk1ve",
   "tickets": {
@@ -8,8 +8,8 @@
       "status": "unavailable"
     },
     "Mixed Open Doubles": {
-      "evidence": "Mixed Open Doubles Add 1 HYROX DOUBLES MIXED | Saturday to the cart",
-      "status": "available"
+      "evidence": "Mixed Open Doubles UNAVAILABLE",
+      "status": "unavailable"
     },
     "Mixed Open Relay": {
       "evidence": "Mixed Open Relay UNAVAILABLE",
