@@ -7,14 +7,6 @@
     {
       "status": "success",
       "monitor_outcome": "success",
-      "recorded_at": "2026-12-20T18:07:09+00:00",
-      "run_id": 50660803425,
-      "run_attempt": 1,
-      "run_url": "https://github.com/matt22/hyrox/actions/runs/50660803425"
-    },
-    {
-      "status": "success",
-      "monitor_outcome": "success",
       "recorded_at": "2026-12-21T17:07:09+00:00",
       "run_id": 50853715075,
       "run_attempt": 1,
@@ -195,6 +187,14 @@
       "run_id": 53177834868,
       "run_attempt": 1,
       "run_url": "https://github.com/matt22/hyrox/actions/runs/53177834868"
+    },
+    {
+      "status": "success",
+      "monitor_outcome": "success",
+      "recorded_at": "2027-01-02T17:06:41+00:00",
+      "run_id": 53329289271,
+      "run_attempt": 1,
+      "run_url": "https://github.com/matt22/hyrox/actions/runs/53329289271"
     }
   ]
 }
